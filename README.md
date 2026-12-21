@@ -36,11 +36,6 @@ I'm using projects to move from:
 
 **Learning → Practicing → Building → Improving**
 
-Some areas I'm exploring:
-
-* 🚲 Bike Rental SQL Case Study
-
-
 ---
 
 ## 📂 What's Inside My GitHub
